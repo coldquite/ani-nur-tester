@@ -14,6 +14,11 @@ window.NUR_DATA={
           "label": "HCI 01 · sn. 2–8, 16, 25–29",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "Jízdenku na mobilu lidé koupí rychle, ale často pro nesprávnou trasu.",
+        "Rozlož situaci na člověka, zařízení a interakci. Navrhni, podle čeho poznáš účinnost, efektivitu a spokojenost.",
+        "Správná jízdenka, čas/kroky a spokojenost jsou tři různé ukazatele; samotné rychlé kliknutí není úspěch."
       ]
     },
     {
@@ -30,6 +35,11 @@ window.NUR_DATA={
           "label": "HCI 01 · sn. 8, 16–18, 28",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "Rozvrhová aplikace má vyhledávání učeben, ale na telefonu se špatně ovládá a čtečka neumí ovládací prvky.",
+        "Rozliš užitečnost, použitelnost, zkušenost a přístupnost. O každé řekni, co lze vyvodit z popisu, co zatím nevíš a jak to ověříš.",
+        "Užitečnost: funkce skutečně řeší potřebu. Použitelnost: dokončení úkolu. UX: vnímání celé zkušenosti. Přístupnost: použití i s asistivní technologií."
       ]
     },
     {
@@ -50,6 +60,11 @@ window.NUR_DATA={
           "label": "ID02 · sn. 5–10",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "Student klikne na ikonu diskety v editoru, ale místo uložení se otevře historie.",
+        "Vysvětli nesoulad mentálních modelů a navrhni ověření, co uživatelé očekávají.",
+        "Odděl očekávání od skutečnosti, změň označení/chování a proveď úlohu bez nápovědy."
       ]
     },
     {
@@ -66,6 +81,11 @@ window.NUR_DATA={
           "label": "HCI 01 · sn. 11–14",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "Na kartě kurzu je ikona srdce bez popisku; po stisku není vidět změna.",
+        "Rozeber affordanci, signifier, zpětnou vazbu a konzistenci s ostatními kartami.",
+        "Urči možnost akce, signál této možnosti, zobrazení výsledku a jednotný vzor prvků."
       ]
     },
     {
@@ -86,6 +106,11 @@ window.NUR_DATA={
           "label": "Vzor semestrální práce · sn. 3: Product Statement",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "Fakulta zvažuje nástroj pro zjištění volných místností, ale tým zatím nezná cílové uživatele.",
+        "Nastav Product Statement a navrhni postup od potřeby přes koncept po ověření.",
+        "Formuluj pro koho, jakou potřebu a výhodu řešení přinese; iteruj na základě uživatelských důkazů."
       ]
     },
     {
@@ -102,6 +127,11 @@ window.NUR_DATA={
           "label": "HCI 02 · sn. 4–18, 21, 28–32",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "Rezervační systém má různé ovládání ve třech sekcích, chybí potvrzení a uživatel si nepamatuje stav.",
+        "Vyber relevantní principy kvality UI, navrhni konkrétní změny a ověření.",
+        "Konzistence, viditelnost stavu, srozumitelné ovládání a prevence chyb musí mít pozorovatelné projevy."
       ]
     },
     {
@@ -118,6 +148,11 @@ window.NUR_DATA={
           "label": "HCI 03 · sn. 2–13, 16–20",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "Porovnej dávkové zpracování úloh z děrných štítků s prací u interaktivního terminálu ve sdíleném počítači.",
+        "Vysvětli, jak vlastnosti hardwaru a dostupnost počítače mění feedback, čekání, způsob zadání úlohy a opravu chyby.",
+        "Dávka odděluje zadání a výsledek, chyba se může projevit pozdě; terminál umožňuje průběžnou interakci a rychlejší korekci, se sdílenými prostředky vznikají další omezení."
       ]
     },
     {
@@ -134,6 +169,11 @@ window.NUR_DATA={
           "label": "HCI 03 · sn. 9–19, 21–29",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "Přepisujete příkazovou aplikaci pro časté zkušené uživatele a příležitostné nováčky.",
+        "Srovnej textové, grafické a konverzační ovládání pro jejich úkoly.",
+        "Vysvětli výhody a kompromisy jednotlivých stylů, ne jen chronologii."
       ]
     },
     {
@@ -150,6 +190,11 @@ window.NUR_DATA={
           "label": "HCI 04 · sn. 4, 9–18, 20–31, 33–37",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "Tým má hledat způsob, jak studenti najdou volnou učebnu v rušném období zkoušek.",
+        "Navrhni průběh brainstormingu včetně zadání, generování a následného výběru.",
+        "Odlož hodnocení při generování, zapisuj všechny nápady; potom seskup a posuzuj proti cíli."
       ]
     },
     {
@@ -170,6 +215,11 @@ window.NUR_DATA={
           "label": "ID02 · sn. 25–30",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "Pozorování: pravidelný student ráno hledá volné učebny z mobilu; vyučující opakovaně kontroluje změny rezervací na desktopu; návštěvník jednorázově hledá budovu bez přihlášení.",
+        "Navrhni hlavní a doplňkovou personu pro nástroj na hledání volných učeben. Uveď, co bys ještě ověřil/a a koho by produkt nemusel cílit.",
+        "Persony odvoď z opakujících se vzorců chování a potřeb, z těchto tří pozorování ještě nevytvářej definitivní závěry; vyber hlavní návrhovou prioritu podle cíle nástroje."
       ]
     },
     {
@@ -190,6 +240,11 @@ window.NUR_DATA={
           "label": "ID02 · sn. 31–35",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "Student potřebuje během krátké přestávky najít volné místo na učení.",
+        "Napiš scénář použití a samostatnou user story; vysvětli rozdíl.",
+        "Scénář popisuje kontext a průběh, user story rolí, cílem a přínosem vyjadřuje potřebu."
       ]
     },
     {
@@ -206,6 +261,11 @@ window.NUR_DATA={
           "label": "HCI 05 · sn. 9–15",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "Student musí opisovat číslo učebny z předchozí obrazovky a pamatovat si kód oboru.",
+        "Rozliš práci krátkodobé, pracovní a dlouhodobé paměti. Navrhni dvě úpravy.",
+        "Zviditelni údaje přenášené mezi kroky; umožni rozpoznání místo vybavování."
       ]
     },
     {
@@ -226,6 +286,11 @@ window.NUR_DATA={
           "label": "HCI 02 · sn. 15–18",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "Dlouhý formulář současně zobrazuje desítky volitelných a povinných polí.",
+        "Urči zdroje kognitivní zátěže, změň strukturu a navrhni ověření.",
+        "Zvaž relevantnost, seskupení, výchozí hodnoty a postupné odkrytí; sleduj chyby i dobu dokončení."
       ]
     },
     {
@@ -242,6 +307,11 @@ window.NUR_DATA={
           "label": "HCI 05 · sn. 16–19",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "V kiosku uživatel vybírá mezi 4 stejně pravděpodobnými akcemi; v druhé variantě mezi 16.",
+        "Aplikuj Hickův–Hymanův zákon, srovnej informační část času a diskutuj, kdy seskupení pomůže.",
+        "V jednoduchém modelu log₂(4)=2, log₂(16)=4 bitů; základní čas zůstává, znalost a vyhledávání model ovlivňují."
       ]
     },
     {
@@ -262,6 +332,11 @@ window.NUR_DATA={
           "label": "HCI 07 · sn. 17, 20",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "Tlačítko A je ve vzdálenosti 240 px a má šířku ve směru pohybu 24 px; B je 120 px daleko a 48 px široké.",
+        "Porovnej index obtížnosti log₂(1+D/W) a navrhni ověření v reálném rozhraní.",
+        "A: log₂(11)≈3,46; B: log₂(3,5)≈1,81. Menší index předpovídá snazší výběr; pozor na chyby a modality."
       ]
     },
     {
@@ -282,6 +357,11 @@ window.NUR_DATA={
           "label": "HCI 05 · sn. 4–8",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "V tmavé místnosti se má na periférii displeje ukazovat varování, které vyžaduje čtení krátkého textu.",
+        "Vysvětli, jak rozložení tyčinek a čípků ovlivňuje vnímání; navrhni řešení.",
+        "Tyčinky pomáhají s detekcí podnětů za nízkého osvětlení a pohybu; detail a rozlišování barev jsou za vhodného světla nejlepší při přímém pohledu. Využij nápadný signál a umožni přečíst detail po zaměření."
       ]
     },
     {
@@ -298,6 +378,11 @@ window.NUR_DATA={
           "label": "HCI 06 · sn. 5–12, 18–19",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "Rozhraní používá stejně intenzivní modré a zelené indikátory na tmavé ploše.",
+        "Vysvětli, proč stejná fyzikální intenzita neznamená stejné vnímání, a jak ověříš čitelnost.",
+        "Zohledni spektrální citlivost, světelné podmínky, kontrast a individuální odlišnosti."
       ]
     },
     {
@@ -322,6 +407,11 @@ window.NUR_DATA={
           "label": "WCAG 2.2 · kontrast textu",
           "url": "https://www.w3.org/TR/WCAG22/#contrast-minimum"
         }
+      ],
+      "practical": [
+        "Na ukázkovém rozhraní je drobný sytě červený text na sytě modrém pozadí.",
+        "Vysvětli problém a navrhni konkrétní čitelnější pár barev; ověř kontrast.",
+        "Sytost není zárukou luminančního kontrastu. Vedle barvy použij zřetelné označení a ověř poměr kontrastu."
       ]
     },
     {
@@ -338,6 +428,11 @@ window.NUR_DATA={
           "label": "HCI 06 · sn. 24–31",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "Tým tvoří logo na obrazovku, plakát a interaktivní výběr odstínu.",
+        "Zvol vhodné barevné modely a vysvětli, co se stane při převodu.",
+        "RGB pro emisní obrazovku, CMYK pro tisk, HSV pomáhá vybírat odstín/sytost/hodnotu (Value, nikoli vnímaný jas), RYB je tradiční výtvarný model."
       ]
     },
     {
@@ -354,6 +449,11 @@ window.NUR_DATA={
           "label": "HCI 06 · sn. 22, 24–26",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "Výchozí barva v osmibitovém RGB je #2A80E0.",
+        "Vypočti její komplement v RGB po jednotlivých kanálech a zhodnoť, zda je automaticky vhodný pro text.",
+        "(42,128,224) → (213,127,31) = #D57F1F. Komplement negarantuje potřebný kontrast."
       ]
     },
     {
@@ -370,6 +470,11 @@ window.NUR_DATA={
           "label": "HCI 07 · sn. 2–14, 19–29",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "Rozvrh má na šířce 1000 px přehlednou tabulku, na 420 px se popisky překrývají.",
+        "Navrhni flexibilní layout a odvoď breakpointy z obsahu, ne názvů zařízení.",
+        "Při změně šířky sleduj, kdy selže obsah; zvaž alternativní prezentaci, čitelnost a klávesnici."
       ]
     },
     {
@@ -386,6 +491,11 @@ window.NUR_DATA={
           "label": "HCI 07 · sn. 15–23, 26–30",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "Správce pracuje s širokou tabulkou místností na desktopu; student kontroluje jednu místnost v tramvaji.",
+        "Navrhni mobilní prioritu informací, ovládání a chování při zhoršeném připojení.",
+        "Rozliš úkoly a kontexty, nabídni dosažitelné cíle a bez ztráty potřebného obsahu řeš omezenou plochu."
       ]
     },
     {
@@ -406,6 +516,11 @@ window.NUR_DATA={
           "label": "W3C WAI · přístupné formuláře",
           "url": "https://www.w3.org/WAI/tutorials/forms/"
         }
+      ],
+      "practical": [
+        "Rezervace vyžaduje jeden typ místnosti, nejvýše tři služby a čas začátku.",
+        "Zvol ovládací prvky, popisky, seskupení a validaci.",
+        "Výlučný výběr řeš vhodným jednovýběrem, nezávislé volby vícevýběrem, čas s jasným formátem a labely."
       ]
     },
     {
@@ -426,6 +541,11 @@ window.NUR_DATA={
           "label": "W3C WAI · oznámení výsledku a chyb",
           "url": "https://www.w3.org/WAI/tutorials/forms/notifications/"
         }
+      ],
+      "practical": [
+        "Uživatel zadá konec rezervace dříve než začátek, stiskne Odeslat a vše se ztratí.",
+        "Uprav prevenci, hlášení a obnovu chyby i hlavní a vedlejší akci.",
+        "Uveď konkrétní problém a nápravu u pole, zachovej údaje, srozumitelně odliš akce."
       ]
     },
     {
@@ -446,6 +566,11 @@ window.NUR_DATA={
           "label": "ID07 · sn. 2–8, 20, 24–26",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "Tým potřebuje ověřit pořadí kroků registrace a později vizuální čitelnost výsledku.",
+        "Porovnej, co otestuješ pomocí wireframu, mockupu a interaktivního prototypu.",
+        "Věrnost a interaktivitu vol podle otázky; drahý detail není univerzální přednost."
       ]
     },
     {
@@ -470,6 +595,11 @@ window.NUR_DATA={
           "label": "Jakob Nielsen · deset heuristik",
           "url": "https://www.nngroup.com/articles/ten-usability-heuristics/"
         }
+      ],
+      "practical": [
+        "Na ochraně rezervace před duplicitou pracuje 5 expertů, z nichž jeden je autorem UI.",
+        "Navrhni heuristickou evaluaci, samostatné průchody a sloučení nálezů.",
+        "Použij konkrétní heuristiky a nezávislá posouzení; sluč popisy bez záměny četnosti za závažnost."
       ]
     },
     {
@@ -486,6 +616,11 @@ window.NUR_DATA={
           "label": "HCI 09 · sn. 6–8, 12–17",
           "url": "https://courses.fit.cvut.cz/NI-NUR/lectures/index.html"
         }
+      ],
+      "practical": [
+        "První návštěvník webu musí získat potvrzení o studiu, ale cesta je skrytá v nabídce.",
+        "Proveď kognitivní průchod jednoho klíčového kroku a srovnej s heuristickou evaluací.",
+        "U cíle ověř viditelnost správné akce, vazbu na cíl a zpětnou vazbu; heuristiky mají širší inspekční záběr."
       ]
     },
     {
@@ -506,6 +641,11 @@ window.NUR_DATA={
           "label": "NN/g · metodika usability testing",
           "url": "https://www.nngroup.com/articles/usability-testing-101/"
         }
+      ],
+      "practical": [
+        "Dva prototypy zápisu na zkoušku vypadají podobně, ale jeden používá nejasné potvrzení.",
+        "Připrav test s reprezentativními uživateli a neutrální úlohou; vyber důkazy.",
+        "Zaznamenej dokončení, chyby, pomoc, pozorování a případně čas; nediktuj kroky k řešení."
       ]
     },
     {
@@ -526,6 +666,11 @@ window.NUR_DATA={
           "label": "W3C · WCAG 2.2",
           "url": "https://www.w3.org/TR/WCAG22/"
         }
+      ],
+      "practical": [
+        "Rozhraní používá zelenou/červenou bez textu, nelze ovládat klávesnicí, skupiny mají neurčité popisky.",
+        "Aplikuj čtyři zásady POUR a ke každé navrhni opravu nebo ověření.",
+        "Vnímatelnost, ovladatelnost, srozumitelnost a robustnost vyžadují odlišné testy."
       ]
     },
     {
@@ -546,6 +691,11 @@ window.NUR_DATA={
           "label": "W3C WAI · první manuální kontroly",
           "url": "https://www.w3.org/WAI/test-evaluate/preliminary/"
         }
+      ],
+      "practical": [
+        "V mobilním webu nefunguje zoom, tlačítka mají jen ikony a chyba formuláře není oznámena čtečce.",
+        "Navrhni konkrétní úpravy a ověř kombinací automatických a ručních testů.",
+        "Zahrň zvětšení/reflow, přístupné názvy, klávesnici a asistivní technologii; automatická kontrola sama nestačí."
       ]
     },
     {
@@ -563,6 +713,11 @@ window.NUR_DATA={
           "label": "Oficiální okruh 31 (2026/27)",
           "url": "https://courses.fit.cvut.cz/NI-NUR/classification/index.html"
         }
+      ],
+      "practical": [
+        "Chcete zjistit skutečné potíže studentů s rozvrhem i to, jak často se s nimi setkávají.",
+        "Zvol výzkumné metody podle otázky a vysvětli, jak se doplní.",
+        "Rozhovor/pozorování odhalí proč a jak, kvantitativní data pomohou zjistit četnost; volbu podřiď cíli."
       ]
     },
     {
@@ -580,6 +735,11 @@ window.NUR_DATA={
           "label": "Oficiální okruh 32 (2026/27)",
           "url": "https://courses.fit.cvut.cz/NI-NUR/classification/index.html"
         }
+      ],
+      "practical": [
+        "Při pozorování studentka opakovaně přepíná mezi dvěma tabulkami, aby zjistila volný termín.",
+        "Vytvoř z pozorování potřebu, ověřitelný požadavek a kritérium přijetí.",
+        "Odděl pozorování od interpretace a řešení; požadavek má být měřitelný a potvrzený s uživateli."
       ]
     },
     {
@@ -601,6 +761,11 @@ window.NUR_DATA={
           "label": "Nielsen Norman Group: Postup inspekce",
           "url": "https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/"
         }
+      ],
+      "practical": [
+        "Máte jeden prototyp přihlášení na zkoušku a čtyři hodnotitele, každý našel jiné nedostatky.",
+        "Urči průběh heuristické evaluace od úloh po syntézu nálezů.",
+        "Nezávislé inspekce, konkrétní evidence a mapování heuristik; sjednocení nálezů se závažností. Kurz doporučuje 5–8 expertů; čtyři jsou omezením této situace, nikoli univerzální optimum."
       ]
     },
     {
@@ -618,6 +783,11 @@ window.NUR_DATA={
           "label": "Oficiální okruh 34 (2026/27)",
           "url": "https://courses.fit.cvut.cz/NI-NUR/classification/index.html"
         }
+      ],
+      "practical": [
+        "Na potvrzení rezervace musí nováček přejít z kalendáře do nabídky „Moje akce“ a kliknout na ikonu bez popisku.",
+        "U jediného kroku aplikuj čtyři otázky kognitivního průchodu.",
+        "Bude mít uživatel správný cíl, všimne si správné akce, spojí ji s cílem a rozpozná pokrok?"
       ]
     },
     {
@@ -635,6 +805,11 @@ window.NUR_DATA={
           "label": "Oficiální okruh 35 (2026/27)",
           "url": "https://courses.fit.cvut.cz/NI-NUR/classification/index.html"
         }
+      ],
+      "practical": [
+        "Designér, tester a doménový expert společně analyzují průchod výběrem zkušebního termínu.",
+        "Navrhni kolaborativní kognitivní průchod, rozdělení rolí a zachycení důkazů.",
+        "Společné průchody kroků a diskuse oproti nezávislé inspekci; moderuj odlišná stanoviska a dokumentuj problémy."
       ]
     },
     {
@@ -656,6 +831,11 @@ window.NUR_DATA={
           "label": "GOV.UK: Moderované testování",
           "url": "https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing"
         }
+      ],
+      "practical": [
+        "Příští týden proběhne test systému rezervací místností s lidmi, kteří ho dosud nepoužili.",
+        "Připrav výzkumný cíl, účastníky, scénář, techniku, etiku a pilotní test.",
+        "Úkoly nesmí prozrazovat postup, pomůcky a záznamy připrav předem; pilot ověří proveditelnost."
       ]
     },
     {
@@ -677,6 +857,11 @@ window.NUR_DATA={
           "label": "GOV.UK: Moderované testování",
           "url": "https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing"
         }
+      ],
+      "practical": [
+        "Účastník během testu neví, jak zrušit rezervaci, a zeptá se, co má kliknout.",
+        "Jako moderátor předveď neutrální úvod, reakci na zablokování a závěrečný rozhovor.",
+        "Neveď k řešení; vyzvi k přemýšlení nahlas, zaznamenej pomoc, po úloze se doptávej otevřeně."
       ]
     },
     {
@@ -698,6 +883,11 @@ window.NUR_DATA={
           "label": "GOV.UK: Moderované testování",
           "url": "https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing"
         }
+      ],
+      "practical": [
+        "Chcete zkoumat nákup jízdenek cestujících ve vlaku i detailní manipulaci s prototypem na desktopu.",
+        "Zvol kontext studie a popiš kompromisy laboratoře, terénu a vzdáleného testu.",
+        "Ekologická validita, kontrola podmínek, dostupnost účastníků a technická omezení jsou trade-offy."
       ]
     },
     {
@@ -715,6 +905,11 @@ window.NUR_DATA={
           "label": "Oficiální okruh 39 (2026/27)",
           "url": "https://courses.fit.cvut.cz/NI-NUR/classification/index.html"
         }
+      ],
+      "practical": [
+        "Tři z pěti účastníků rezervaci nedokončili; v logu je pouze údaj „chyba na posledním kroku“.",
+        "Přepiš nález tak, aby měl kontext, pozorování, dopad a důkaz, a označ nejistotu.",
+        "Nálezy mají reprodukovatelný kontext a evidenci; nezaměňuj pozorování a příčinu, kterou teprve ověřuješ."
       ]
     },
     {
@@ -732,6 +927,11 @@ window.NUR_DATA={
           "label": "Oficiální okruh 40 (2026/27)",
           "url": "https://courses.fit.cvut.cz/NI-NUR/classification/index.html"
         }
+      ],
+      "practical": [
+        "V testu se objevilo 20 kosmetických nedostatků a vzácný problém, který znemožní zrušit chybnou platbu.",
+        "Prioritizuj zjištění s ohledem na dopad, četnost, kritičnost a náklady opravy.",
+        "Rozliš závažnost pro uživatele od prioritního pořadí implementace, nezanedbej vysoce dopadové vzácné chyby."
       ]
     },
     {
@@ -749,6 +949,11 @@ window.NUR_DATA={
           "label": "Oficiální okruh 41 (2026/27)",
           "url": "https://courses.fit.cvut.cz/NI-NUR/classification/index.html"
         }
+      ],
+      "practical": [
+        "Uživatelé při rezervaci přehlédnou potvrzovací krok, tým navrhuje tři různé změny.",
+        "Ukaž cestu od zjištění k hypotéze o příčině, redesignu a jeho ověření.",
+        "Propoj evidenci, návrhovou změnu, očekávaný výsledek a následný test; iteruj."
       ]
     },
     {
@@ -766,6 +971,11 @@ window.NUR_DATA={
           "label": "Oficiální okruh 42 (2026/27)",
           "url": "https://courses.fit.cvut.cz/NI-NUR/classification/index.html"
         }
+      ],
+      "practical": [
+        "Fakultní web má informace o zkouškách rozptýlené mezi několik sekcí, přestože menu je vizuálně čisté.",
+        "Navrhni informační architekturu a odděl její úlohu od samotné navigace.",
+        "Struktury obsahu, názvy a vztahy jsou IA; menu, vyhledávání a orientační prvky umožňují pohyb."
       ]
     },
     {
@@ -783,6 +993,11 @@ window.NUR_DATA={
           "label": "Oficiální okruh 43 (2026/27)",
           "url": "https://courses.fit.cvut.cz/NI-NUR/classification/index.html"
         }
+      ],
+      "practical": [
+        "Není jasné, zda zkouškové termíny patří pod „Studium“ nebo „Rozvrh“. Tým má dva návrhy hierarchie.",
+        "Navrhni card sorting a tree testing pro rozdílné fáze a vyhodnoť výsledky.",
+        "Card sorting navrhuje seskupení/pojmenování, tree testing ověřuje dohledání v textové hierarchii."
       ]
     },
     {
@@ -800,6 +1015,11 @@ window.NUR_DATA={
           "label": "Oficiální okruh 44 (2026/27)",
           "url": "https://courses.fit.cvut.cz/NI-NUR/classification/index.html"
         }
+      ],
+      "practical": [
+        "Studenti při hledání termínů používají menu, vyhledávání i odkazy z rozvrhu.",
+        "Navrhni navigační cestu, alternativy, orientaci a způsob ověření.",
+        "Jasné názvy, indikace aktuální polohy a konzistentní přechody; testuj úspěšnost dohledání."
       ]
     },
     {
@@ -817,6 +1037,11 @@ window.NUR_DATA={
           "label": "Oficiální okruh 45 (2026/27)",
           "url": "https://courses.fit.cvut.cz/NI-NUR/classification/index.html"
         }
+      ],
+      "practical": [
+        "Požadavek říká, že student má do minuty najít a rezervovat volnou studovnu.",
+        "Popiš nebo načrtni hlavní a chybovou cestu interaktivního prototypu. Navrhni úkol a způsob, jak ověříš kritérium do jedné minuty.",
+        "Každý krok od požadavku musí být průchozí; otestuj včetně výsledku, chyb a potřebných variant."
       ]
     },
     {
@@ -834,6 +1059,11 @@ window.NUR_DATA={
           "label": "Oficiální okruh 46 (2026/27)",
           "url": "https://courses.fit.cvut.cz/NI-NUR/classification/index.html"
         }
+      ],
+      "practical": [
+        "Rozhovor s AI recepcí se má testovat dříve, než je skutečně implementován.",
+        "Zvol nízkou/vysokou věrnost a vysvětli, jak simuluješ část funkce metodou Wizard of Oz.",
+        "Věrnost zvol podle cíle, simulaci prováděj konzistentně a eticky; ověř zkušenost, nikoli neexistující přesnost modelu."
       ]
     },
     {
@@ -851,6 +1081,11 @@ window.NUR_DATA={
           "label": "Oficiální okruh 47 (2026/27)",
           "url": "https://courses.fit.cvut.cz/NI-NUR/classification/index.html"
         }
+      ],
+      "practical": [
+        "Rozhraní přihlášení funguje pouze pro ideální správné údaje ve stabilní síti.",
+        "Doplň stavy čekání, chyby, prázdna a návratu; popiš přechody.",
+        "Modeluj předvídatelný stav po každé akci a možnost nápravy, nikoli pouze happy path."
       ]
     },
     {
@@ -872,6 +1107,11 @@ window.NUR_DATA={
           "label": "GOV.UK Design System: Kritéria pro příspěvky",
           "url": "https://design-system.service.gov.uk/community/contribution-criteria/"
         }
+      ],
+      "practical": [
+        "Tři týmy tvoří různé weby, všechny vypadají podobně, ale tlačítka mají jiné názvy, stavy a chování.",
+        "Navrhni součásti designového systému a odliš je od statické vizuální příručky.",
+        "Tokeny, komponenty v návrhu i kódu, vzory, dokumentace a pravidla použití tvoří živý systém."
       ]
     },
     {
@@ -893,6 +1133,11 @@ window.NUR_DATA={
           "label": "GOV.UK Design System: Kritéria pro příspěvky",
           "url": "https://design-system.service.gov.uk/community/contribution-criteria/"
         }
+      ],
+      "practical": [
+        "Návrhová knihovna má novou komponentu, ale tři produkční aplikace stále používají starou variantu.",
+        "Navrhni governance, verze, komunikaci a ověření zavedení změny.",
+        "Závazné vlastnictví, proces příspěvků, dokumentace a migrace, testy a zpětná vazba brání rozchodu."
       ]
     },
     {
@@ -914,6 +1159,11 @@ window.NUR_DATA={
           "label": "W3C: Reflow (WCAG 2.2, 1.4.10)",
           "url": "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html"
         }
+      ],
+      "practical": [
+        "Web funguje na 375 a 1440 px, ale na šířkách mezi nimi se text překrývá; zvětšení rozbije layout.",
+        "Navrhni plynulé rozměry, flexibilní komponenty a ověř šířky i zvětšení.",
+        "Flexibilní layout, omezení rozměrů a reflow; testuj kritické mezilehlé šířky a obsah, nejen dva viewporty."
       ]
     },
     {
@@ -935,6 +1185,11 @@ window.NUR_DATA={
           "label": "Amershi a kol.: Guidelines for Human-AI Interaction",
           "url": "https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/"
         }
+      ],
+      "practical": [
+        "Nástroj pro rozvrh umí pevný příkaz „ukaž středu“ i volný chat s možností neočekávané odpovědi.",
+        "Navrhni odlišná očekávání a ovládání obou typů.",
+        "Pevný příkaz má vymezený vstup/výstup, generativní systém je flexibilní i nejistý; ukaž schopnosti a nápravu."
       ]
     },
     {
@@ -956,6 +1211,11 @@ window.NUR_DATA={
           "label": "Amershi a kol.: Guidelines for Human-AI Interaction",
           "url": "https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/"
         }
+      ],
+      "practical": [
+        "Student otevře asistenta a prázdné pole „Napiš cokoliv“, ale neví, jaké údaje nástroj zná.",
+        "Navrhni onboarding a postupné objevování schopností a limitů.",
+        "Příklady užitečných dotazů, omezení, podpora prvního úspěchu a jasná možnost úpravy výsledku."
       ]
     },
     {
@@ -977,6 +1237,11 @@ window.NUR_DATA={
           "label": "Amershi a kol.: Guidelines for Human-AI Interaction",
           "url": "https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/"
         }
+      ],
+      "practical": [
+        "AI říká, že je zkušební termín volný, ovšem zdroj rozvrhu je starý.",
+        "Navrhni reprezentaci nejistoty, ověření zdroje a bezpečné chování při neověřené odpovědi.",
+        "Nefabrikuj jistotu ani čísla; uveď stáří/zdroj, umožni nezávislé ověření a přesun k autoritativnímu údaji."
       ]
     },
     {
@@ -998,6 +1263,11 @@ window.NUR_DATA={
           "label": "Amershi a kol.: Guidelines for Human-AI Interaction",
           "url": "https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/"
         }
+      ],
+      "practical": [
+        "AI navrhne přesun zkoušky na jiný termín a automatická akce může zasáhnout mnoho studentů.",
+        "Navrhni skutečné zapojení člověka před provedením změny.",
+        "Člověk má relevantní přehled, možnost opravit/odmítnout a jasnou pravomoc; samotné tlačítko OK nestačí."
       ]
     },
     {
@@ -1019,6 +1289,11 @@ window.NUR_DATA={
           "label": "Amershi a kol.: Guidelines for Human-AI Interaction",
           "url": "https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/"
         }
+      ],
+      "practical": [
+        "AI doporučuje termíny na základě osobních údajů i dostupnosti studentů.",
+        "Urči rizika diskriminace, úniku dat a škodlivých akcí a navrhni konkrétní opatření.",
+        "Minimalizace dat, oprávnění, testy dopadů na různé skupiny, kontrola citlivých akcí a možnost reklamace."
       ]
     },
     {
@@ -1036,6 +1311,11 @@ window.NUR_DATA={
           "label": "Oficiální okruh 56 (2026/27)",
           "url": "https://courses.fit.cvut.cz/NI-NUR/classification/index.html"
         }
+      ],
+      "practical": [
+        "Uživatel má brýle zobrazující navigační šipku do skutečného prostoru, další prototyp zobrazuje celý virtuální sál.",
+        "Rozliš zařízení a modality AR/VR/MR a navrhni vhodné použití.",
+        "Rozhoduje vztah virtuálního obsahu k reálnému prostředí; brýle samy klasifikaci neurčují."
       ]
     },
     {
@@ -1057,6 +1337,11 @@ window.NUR_DATA={
           "label": "Microsoft: Gaze and commit",
           "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/design/gaze-and-commit"
         }
+      ],
+      "practical": [
+        "V brýlích pohledem vybíráte místnosti; při čtení názvů se samovolně spouští rezervace.",
+        "Řeš efekt Midas touch a navrhni potvrzení volby a ověření chybovosti.",
+        "Odděl pozornost od úmyslu, např. pohled + gestem potvrzení; zvaž kalibraci, zpětnou vazbu a únavu."
       ]
     },
     {
@@ -1074,6 +1359,11 @@ window.NUR_DATA={
           "label": "Oficiální okruh 58 (2026/27)",
           "url": "https://courses.fit.cvut.cz/NI-NUR/classification/index.html"
         }
+      ],
+      "practical": [
+        "Aplikace reaguje na mávnutí rukou, někdy gesta rozpozná při běžné chůzi.",
+        "Navrhni snadno naučitelnou a rozpoznatelnou sadu gest, jejich zobrazení a nápravu chyb.",
+        "Rozliš úmyslná gesta od běžného pohybu, zajisti nápovědu, odezvu, alternativu a ověř kontext."
       ]
     },
     {
@@ -1091,6 +1381,11 @@ window.NUR_DATA={
           "label": "Oficiální okruh 59 (2026/27)",
           "url": "https://courses.fit.cvut.cz/NI-NUR/classification/index.html"
         }
+      ],
+      "practical": [
+        "Na vozidlovém rozhraní chce systém mluveně upozornit na změnu trasy a rozpoznat příkaz řidiče.",
+        "Rozliš řečový dialog a neřečové zvuky a navrhni jejich použití.",
+        "Řeč pro významově bohatý vstup/výstup, neřečové signály pro rychlé upozornění; zvaž hluk a rušení."
       ]
     },
     {
@@ -1108,6 +1403,11 @@ window.NUR_DATA={
           "label": "Oficiální okruh 60 (2026/27)",
           "url": "https://courses.fit.cvut.cz/NI-NUR/classification/index.html"
         }
+      ],
+      "practical": [
+        "Hodinky upozorní na začátek zkoušky vibrací; telefon nabídne podrobnosti a hlasové ovládání.",
+        "Navrhni spolupráci modalit podle kontextu, dostupnosti a soukromí.",
+        "Modalita musí odpovídat kontextu, zrakové/sluchové/hmatové signály se mohou doplňovat; vyhni se zbytečné dvojznačnosti."
       ]
     }
   ],
@@ -1279,6 +1579,9 @@ window.NUR_DATA={
       "short": "Procento odchodů není univerzální zákon. Odezva má být okamžitě patrná; při delším čekání ukážu, co probíhá, a nabídnu bezpečný další krok.",
       "long": "Tradiční orientační meze pro vnímání odezvy jsou přibližně 0,1 s, 1 s a 10 s: přímá reakce, zachování toku myšlenek a udržení pozornosti. Nejde o předpověď, kolik lidí opustí konkrétní stránku. Pro výpočet či nahrávání ukážu stav; procenta použiji jen při smysluplném odhadu. U dlouhé úlohy lze umožnit zrušení nebo návrat později. Skutečné odchody měřím zvlášť pro danou úlohu, zařízení a kvalitu sítě.",
       "sources": [
+        {
+          "label": "FIT Wiki: zápis 16. 12. 2019, s. 1 (historická otázka o 99 % uživatelů)"
+        },
         {
           "label": "FIT Wiki: zápis 12. 1. 2015, s. 2 (historická inspirace)"
         },
