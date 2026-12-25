@@ -70,7 +70,7 @@ function transact(change,done=()=>{},replace=false){
 let view='practice',practiceType='official',practiceTopic='',bankType='',bankTopic='',search='',revealKey=null,pinKey=null,lastGradeAt=0,practiceTimer=null,grading=false,revealedRecord=null;
 let studyMode='anki',randomPass=null,skipped=new Set();
 const STUDY_KEY='ani-nur:study:v1',filterOpen={practice:false,bank:false};
-const types=[['','Všechny otázky'],['official','Oficiální otázky'],['historical','Historické / FIT Wiki']];
+const types=[['','Všechny otázky'],['official','Oficiální okruhy'],['historical','Historické / FIT Wiki']];
 const subset=(t,topic)=>bank.filter(c=>(!t||c.type===t)&&(!topic||c.topic===topic));
 const topicsFor=t=>[...new Set(subset(t,'').map(c=>c.topic))].sort(sortCZ);
 function selectionKey(t,topic=''){return t+'|'+topic}
@@ -105,7 +105,7 @@ function randomRemaining(cards){let changed=false;if(!randomPass){randomPass={or
 function consumeRandom(c){if(randomPass?.order.includes(c.key)&&!randomPass.done.includes(c.key)){randomPass.done.push(c.key);saveSession()}}
 function clearPractice(focus){pinKey=null;revealKey=null;saveSession();paint();if(focus)$('#'+focus)?.focus({preventScroll:true})}
 function changeSelection(which,key,focus=true){if(grading)return;const x=selections.get(key);if(!x)return;
- if(which==='practice'){practiceType=x.type;practiceTopic=x.topic;clearPractice(focus?'practice-filter':null)}
+ if(which==='practice'){if(studyMode==='random'&&randomPass&&!randomPass.done.length&&key!==selectionKey(practiceType,practiceTopic))randomPass=null;practiceType=x.type;practiceTopic=x.topic;clearPractice(focus?'practice-filter':null)}
  else{bankType=x.type;bankTopic=x.topic;saveSession();paint();if(focus)$('#bank-filter')?.focus({preventScroll:true})}
 }
 function resetFilter(which){if(grading)return;const key=which==='practice'?'official|':'|';if(which==='bank')search='';filterOpen[which]=false;changeSelection(which,key,false);$('#'+which+'-filter-summary')?.focus({preventScroll:true})}
@@ -122,11 +122,13 @@ function filterBox(which){
  details.open=filterOpen[which];return details;
 }
 function setMode(mode){if(grading||mode===studyMode)return;studyMode=mode;clearPractice('mode-'+mode);message(mode==='anki'?'Intervalové opakování.':'Náhodná série vybraných otázek.')}
-function restartRandom(cards){if(grading)return;randomPass={order:choose(cards).map(c=>c.key),done:[]};clearPractice();$('#question-title')?.focus();message('Nová náhodná série ve zvoleném výběru.')}
-function undoSkips(cards){if(grading)return;for(const c of cards)skipped.delete(c.key);clearPractice();$('#question-title')?.focus()}
-function skipCard(c){if(grading||pinKey!==c.key||view!=='practice')return;if(studyMode==='random')consumeRandom(c);else skipped.add(c.key);clearPractice();$('#question-title')?.focus();message('Přeskočeno bez hodnocení.')}
+function focusCurrent(){($('#question-title')||$('#study-empty'))?.focus()}
+function restartRandom(cards){if(grading)return;randomPass={order:choose(cards).map(c=>c.key),done:[]};clearPractice();focusCurrent();message('Nová náhodná série ve zvoleném výběru.')}
+function studyAhead(cards){if(grading)return;studyMode='random';if(!randomRemaining(cards).length)randomPass={order:choose(cards).map(c=>c.key),done:[]};clearPractice();focusCurrent()}
+function undoSkips(cards){if(grading)return;for(const c of cards)skipped.delete(c.key);clearPractice();focusCurrent()}
+function skipCard(c){if(grading||pinKey!==c.key||view!=='practice')return;if(studyMode==='random')consumeRandom(c);else skipped.add(c.key);clearPractice();focusCurrent();message('Přeskočeno bez hodnocení.')}
 const pos=c=>c.type==='official'?'O'+String(c.id).padStart(2,'0'):/^H\d+$/.test(c.id)?c.id:'H'+String(c.index).padStart(2,'0');
-function questionHead(c,st){return el('header',{class:'qhead'},el('div',{class:'meta'},el('span',{},pos(c)+' · '+(c.type==='official'?'Oficiální':'Historická')+' · '+c.topic),el('span',{class:'qstate'},st)),el('h2',{id:'question-title',tabindex:'-1'},c.q))}
+function questionHead(c,st){return el('header',{class:'qhead'},el('div',{class:'meta'},el('span',{},pos(c)+' · '+(c.type==='official'?'Oficiální okruh':'Historická inspirace')+' · '+c.topic),el('span',{class:'qstate'},st)),el('h2',{id:'question-title',tabindex:'-1'},c.q))}
 const recordKey=(c)=>JSON.stringify(state.cards[c.key]||null);
 function handleGrade(c,g){
  const now=Date.now();if(view!=='practice'||grading||revealKey!==c.key||pinKey!==c.key||now-lastGradeAt<350)return;lastGradeAt=now;grading=true;
@@ -134,7 +136,7 @@ function handleGrade(c,g){
  transact(()=>{
   if(recordKey(c)!==expected)return false;
   const old=state.cards[c.key];next=plan(old,g);state.cards[c.key]={level:next.level,reps:(old?.reps||0)+1,lapses:(old?.lapses||0)+(g===0?1:0),last:now,due:now+next.delta,grade:g};return true;
- },applied=>{if(applied&&mode==='random')consumeRandom(c);grading=false;revealKey=null;pinKey=null;paint();if(view==='practice')$('#question-title')?.focus();message(applied?'Hodnocení: '+grades[g]+'. Další opakování za '+next.label+'.':'Tato kartička byla mezitím ohodnocena v jiné kartě prohlížeče. Záznam nebyl zdvojen.')});
+ },applied=>{if(applied&&mode==='random')consumeRandom(c);grading=false;revealKey=null;pinKey=null;paint();if(view==='practice')focusCurrent();message(applied?'Hodnocení: '+grades[g]+'. Další opakování za '+next.label+'.':'Tato kartička byla mezitím ohodnocena v jiné kartě prohlížeče. Záznam nebyl zdvojen.')});
 }
 function reveal(c){if(grading||pinKey!==c.key||revealKey===c.key)return;revealKey=c.key;revealedRecord=recordKey(c);paint();$('#study-answer')?.focus();message('Odpověď zobrazena. Nyní ohodnoť svou paměť.')}
 function practice(){
@@ -142,10 +144,10 @@ function practice(){
  if(curr?.key!==pinKey){revealKey=null;pinKey=curr?.key||null}
  const skipCount=cards.filter(c=>skipped.has(c.key)).length,done=random?cards.length-queue.length:0;
  const nodes=[title('','Procvičování'),el('section',{class:'study-controls'},el('div',{class:'mode-group',role:'group','aria-label':'Režim učení'},btn('Anki – opakování',()=>setMode('anki'),'',{id:'mode-anki','aria-pressed':String(!random)}),btn('Náhodná série',()=>setMode('random'),'',{id:'mode-random','aria-pressed':String(random)})),filterBox('practice'),
- random?el('div',{class:'study-status random-status'},el('div',{},el('b',{},done+' / '+cards.length),' prošlých (i přeskočené) · ',el('b',{},queue.length),' zbývá'),btn('Nová série',()=>restartRandom(cards),'quiet'),el('progress',{value:done,max:Math.max(1,cards.length),'aria-label':'Průchod náhodnou sérií'})):
- el('div',{class:'study-status'},el('span',{},el('b',{},anki.due.length),' k opakování · ',el('b',{},anki.fresh.length),' nových · '+anki.wait.length+' naplánovaných'),skipCount?btn('Vrátit přeskočené ('+skipCount+')',()=>undoSkips(cards),'quiet'):null),
+ random?el('div',{class:'study-status random-status'},el('div',{},el('b',{},done+' / '+cards.length),' prošlých (i přeskočené) · ',el('b',{},queue.length),' zbývá'),queue.length?btn('Nová série',()=>restartRandom(cards),'quiet'):null,el('progress',{value:done,max:Math.max(1,cards.length),'aria-label':'Průchod náhodnou sérií'})):
+ el('div',{class:'study-status'},el('span',{},el('b',{},anki.due.length),' k opakování · ',el('b',{},anki.fresh.length),' nových · '+anki.wait.length+' naplánovaných'),skipCount&&queue.length?btn('Vrátit přeskočené ('+skipCount+')',()=>undoSkips(cards),'quiet'):null),
  p(random?'Každá vybraná otázka jednou. Hodnocení se ukládá i pro Anki.':'Nejdřív splatné, potom nové. Hodnocení určí další opakování.','mode-hint'))];
- if(!curr){const future=!random&&anki.wait[0];nodes.push(box(el('h2',{},random&&cards.length?'Série dokončena':cards.length?'Pro tuto chvíli hotovo':'Žádné otázky v tomto výběru'),p(random&&cards.length?'Pro nový průchod spusť další sérii.':future?'Další opakování: '+iso(state.cards[future.key].due)+'.'+(skipCount?' Přeskočené můžeš vrátit výše.':''):cards.length?'Vrať přeskočené nebo změň režim.':'Změň výběr.','muted'),el('div',{class:'actions'},!cards.length?btn('Obnovit výběr',()=>resetFilter('practice')):random?btn('Nová série',()=>restartRandom(cards),'primary'):btn('Procvičit s předstihem',()=>setMode('random'),'primary'))));
+ if(!curr){const future=!random&&anki.wait[0];nodes.push(box(el('h2',{id:'study-empty',tabindex:'-1'},random&&cards.length?'Série dokončena':cards.length?'Pro tuto chvíli hotovo':'Žádné otázky v tomto výběru'),p(random&&cards.length?'Pro nový průchod spusť další sérii.':future?'Další opakování: '+iso(state.cards[future.key].due)+'.'+(skipCount?' Můžeš také vrátit přeskočené.':''):cards.length?'Vrať přeskočené nebo změň režim.':'Změň výběr.','muted'),el('div',{class:'actions'},!cards.length?btn('Obnovit výběr',()=>resetFilter('practice')):random?btn('Nová série',()=>restartRandom(cards),'primary'):skipCount?btn('Vrátit přeskočené ('+skipCount+')',()=>undoSkips(cards),'primary'):btn('Procvičit s předstihem',()=>studyAhead(cards),'primary'),!random&&skipCount&&cards.length?btn('Procvičit s předstihem',()=>studyAhead(cards),'quiet'):null)));
  if(future)practiceTimer=setTimeout(()=>{wakeStudy()},Math.max(250,Math.min(2147480000,state.cards[future.key].due-Date.now()+30)));return nodes}
  const v=state.cards[curr.key],shown=revealKey===curr.key;
  const content=shown?el('div',{class:'body'},answer(curr,true),el('section',{class:'rating'},el('h3',{id:'grade-title',tabindex:'-1'},'Jak dobře si odpověď pamatuješ?'),el('div',{class:'grades'},grades.map((g,i)=>el('button',{type:'button',class:'grade',onclick:()=>handleGrade(curr,i)},el('b',{},g),el('small',{},plan(v,i).label)))),el('div',{class:'study-actions rating-footer'},p('Klávesnice 1–4','hint'),btn('Přeskočit bez hodnocení',()=>skipCard(curr),'quiet')))):
