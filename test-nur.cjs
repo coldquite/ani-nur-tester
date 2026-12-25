@@ -58,7 +58,7 @@ const nextKey=api.study().key;api=launch(src(),false,session);eq(api.study().mod
 api.changeSelection('practice','historical|',false);ok(txt().includes('0 / 1'),'counts scoped to selected historical');eq(api.study().key,'historical:1');press('Přeskočit');ok(txt().includes('Série dokončena'));eq(Object.keys(durable().cards).length,1,'historical skip does not grade');
 api.changeSelection('practice','official|',false);ok(txt().includes('2 / 6'),'return to official preserves progress and excludes historical done');eq(api.study().key,nextKey);
 api.resetFilter('practice');eq(api.study().selection,'official|');eq(durable().cards[second].reps,1,'clearing filter does not reset progress');
-const againKey=api.study().key;time+=1000;press('Ukázat');press('Znovu');eq(durable().cards[againKey].due-durable().cards[againKey].last,600000,'random Again updates interval');time+=600001;api=launch(src(),false,session);ok(api.study().key!==againKey,'due Again card does not repeat within random pass');let advanced=[];while(api.study().key){advanced.push(api.study().key);press('Přeskočit')}eq(new Set(advanced).size,3);ok(!advanced.some(k=>[first,second,againKey].includes(k)),'each card once per series');ok(txt().includes('Série dokončena'));
+const againKey=api.study().key;time+=1000;press('Ukázat');press('Znovu');eq(durable().cards[againKey].due-durable().cards[againKey].last,600000,'random Again updates interval');time+=600001;api=launch(src(),false,session);ok(api.study().key!==againKey,'due Again card does not repeat within random pass');let advanced=[];while(api.study().key){advanced.push(api.study().key);press('Přeskočit')}eq(new Set(advanced).size,3);ok(!advanced.some(k=>[first,second,againKey].includes(k)),'each card once per series');ok(txt().includes('Série dokončena'));eq(finds(node(),n=>n.tagName==='button'&&n.textContent.includes('Nová série')).length,1,'single restart on completed series');
 press('Nová série');eq(api.study().pass.done,[]);eq(api.study().pass.order.length,6);
 press('Anki – opakování');const beforeSkip=JSON.stringify(durable());const ankiFirst=api.study().key;press('Přeskočit');ok(api.study().key!==ankiFirst,'Anki skip advances');eq(JSON.stringify(durable()),beforeSkip,'Anki skip never rates');
 press('Vrátit přeskočené');eq(api.study().key,ankiFirst,'restore skipped cards');
@@ -66,6 +66,16 @@ time+=86400000+1;api=launch(src(),false,session);eq(api.study().mode,'anki');eq(
 api.changeSelection('practice','official|HCI',false);ok(api.study().selection==='official|HCI','one topic selector');eq(subsetCheck(),true);
 function subsetCheck(){return api.bank.find(c=>c.key===api.study().key)?.topic==='HCI'}
 sess['ani-nur:study:v1']='{"mode":"random","practice":"bogus|","pass":{"order":["nope"],"done":["nope"]},"skipped":["nope"]}';api=launch(src(),false,session);eq(api.study().selection,'official|');eq(api.study().pass.order.length,6,'invalid random session recovered');eq(api.study().skipped,[],'invalid skip session rejected');
+
+
+// With no consumed cards, a scope change starts a genuinely shuffled pass
+// containing only the new selected set. Existing completed passes are not repeated implicitly.
+storeState(fresh());delete sess['ani-nur:study:v1'];loc.hash='#practice';api=launch(BANK.NUR_DATA,false,session);press('Náhodná série');eq(api.study().pass.order.length,60);
+api.changeSelection('practice','|',false);eq(api.study().pass.order.length,81,'all-bank random pass');eq(new Set(api.study().pass.order).size,81);ok(txt().includes('0 / 81'));
+api.changeSelection('practice','official|AI v interakčním designu',false);eq(api.study().pass.order.length,5,'single category random pass');ok(api.study().pass.order.every(k=>api.bank.find(c=>c.key===k).topic==='AI v interakčním designu'));
+const futureState=fresh();for(let i=1;i<=6;i++)futureState.cards['official:'+i]={level:0,reps:1,lapses:0,last:time,due:time+86400000,grade:2};storeState(futureState);
+sess['ani-nur:study:v1']=JSON.stringify({mode:'anki',practice:'official|',bank:'|',search:'',skipped:[],pass:{order:Array.from({length:6},(_,i)=>'official:'+(i+1)),done:Array.from({length:6},(_,i)=>'official:'+(i+1))}});
+api=launch(src(),false,session);ok(!api.study().key,'all selected cards scheduled');press('Procvičit s předstihem');eq(api.study().mode,'random');eq(api.study().pass.done,[],'early-review CTA starts a new completed pass');ok(!!api.study().key,'early review presents a question');eq(durable(),futureState,'switching to early-review never rates implicitly');
 
 console.log('ANI-NUR: '+asserts+' assertions passed');
 })().catch(err=>{ console.error(err); process.exitCode=1; });
